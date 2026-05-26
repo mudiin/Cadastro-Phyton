@@ -213,8 +213,14 @@ while True:
 
         print('\n')
         print('Selecione uma opção valida!'.center(70, '='))
-           
+
+
+
         continue
+print("Ola")
+
+
+
 
 
 
